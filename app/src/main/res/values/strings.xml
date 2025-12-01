@@ -1,0 +1,42 @@
+<!--
+  ~ Copyright (C) 2023 The Android Open Source Project
+  ~
+  ~ Licensed under the Apache License, Version 2.0 (the "License");
+  ~ you may not use this file except in compliance with the License.
+  ~ You may obtain a copy of the License at
+  ~
+  ~     https://www.apache.org/licenses/LICENSE-2.0
+  ~
+  ~ Unless required by applicable law or agreed to in writing, software
+  ~ distributed under the License is distributed on an "AS IS" BASIS,
+  ~ WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+  ~ See the License for the specific language governing permissions and
+  ~ limitations under the License.
+  -->
+<resources>
+    <string name="app_name">Paises del Mundo</string>
+    <string name="architecture">Mexico</string>
+    <string name="automotive">Brasil</string>
+    <string name="biology">Cuba</string>
+    <string name="crafts">Suiza</string>
+    <string name="business">Japon</string>
+    <string name="culinary">China</string>
+    <string name="design">Noruega</string>
+    <string name="ecology">Tailandia</string>
+    <string name="engineering">Arabia Saudita</string>
+    <string name="fashion">Estados Unidos</string>
+    <string name="finance">Canada</string>
+    <string name="film">España</string>
+    <string name="gaming">Rusia</string>
+    <string name="geology">Ucrania</string>
+    <string name="drawing">Bielorrusia</string>
+    <string name="history">Francia</string>
+    <string name="journalism">Inglaterra</string>
+    <string name="law">Venezuela</string>
+    <string name="lifestyle">Chile</string>
+    <string name="music">EL Salvador</string>
+    <string name="painting">Australia</string>
+    <string name="photography">Corea del Norte</string>
+    <string name="physics">Corea del Sur</string>
+    <string name="tech">Alemania</string>
+</resources>
